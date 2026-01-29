@@ -1,0 +1,40 @@
+.accopanel h4 {
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transform: all 0.4s ease-in-out;
+    position: relative;
+}
+
+h4.acchead::before{
+    content: '+';
+    position: absolute;
+    right: 10px;
+    top: 8px;
+}
+
+.accopanel h4.active::before{
+    content: '-';
+}
+
+.accopanel h4.active{
+    background-color: orange;
+}
+
+.accopanel h4:is(:active, :focus, :hover){
+    background-color: orange;
+
+}
+.accopanel p {
+    margin: 0;
+    border: 1px solid #000;
+    padding: 15px;
+    display: none;
+}
+
+.accopanel h4.active + p{
+    display: block;
+}
